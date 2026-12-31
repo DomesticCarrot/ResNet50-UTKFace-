@@ -1,0 +1,17 @@
+name: utkface5070
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - pillow
+  - scikit-learn
+  - matplotlib
+  - tqdm
+  - pip:
+      - torch==2.7.0
+      - torchvision==0.22.0
+      - torchaudio==2.7.0
